@@ -575,8 +575,8 @@
         },
         {
           "importpath": "github.com/go-git/go-git/v5",
-          "sha256": "81db351daab0c4dddd9fd0849d4428c0197d60042cbd335c2b506bb854cf4a4a",
-          "version": "v5.19.4"
+          "sha256": "b7a1ddcfb0e262d82726df209f2fbd5aaff17ae0308803a8a8c06635fe11f822",
+          "version": "v5.19.5"
         },
         {
           "importpath": "github.com/google/go-cmp",
@@ -664,6 +664,11 @@
           "version": "v0.3.3"
         },
         {
+          "importpath": "golang.org/x/crypto",
+          "sha256": "25c02ae7b3768133bc5e104ad669c3413f6b0362bd659925ec2586361a1e947f",
+          "version": "v0.60.0"
+        },
+        {
           "importpath": "golang.org/x/exp/typeparams",
           "sha256": "49064f2b6b5944e091bc67f34eeb5719b0052df7333d88871735d3e8ac0715aa",
           "version": "v0.0.0-20231108232855-2478ac86f678"
@@ -675,8 +680,8 @@
         },
         {
           "importpath": "golang.org/x/net",
-          "sha256": "7bbcec6b6af859939ec01bbe5234e556c867bf80e171abc23ad16c2c8e3951fe",
-          "version": "v0.62.0"
+          "sha256": "c329a2874153bc269518b12a50b7c9deca0630f1cdd1cc97de3723fcf307cf7b",
+          "version": "v0.64.0"
         },
         {
           "importpath": "golang.org/x/sync",
