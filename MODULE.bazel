@@ -45,6 +45,6 @@ bazel_dep(
 )
 git_override(
     module_name = "phst_update_workspace_snippets",
-    commit = "8bd7014c68dcd647f848665dac78363c9195413b",
+    commit = "eddb80bb9dc3113e561c2949803ce25cf7a0a595",
     remote = "https://github.com/phst/update-workspace-snippets.git",
 )
